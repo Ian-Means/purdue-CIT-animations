@@ -1,0 +1,68 @@
+/*
+Colors:
+#CFB991 Boilermaker Gold
+#000000 Black
+#8E6F3E Aged
+#DAAA00 Rush
+#DDB945 Field
+#EBD99F Dust
+#555960 Steel
+#6F727B Cool Gray
+#9D9795 Railway Gray
+#C4BFC0 Steam
+*/
+.splash {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-image: url(pi-purdue-indysign-LO.jpg);
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: cover;
+}
+@keyframes cwRotate {
+    0%   {left: 45%; top: 10%;}
+    20%  {left: 70%; top: 30%; transform: skewY(40deg);}
+    40%  {left: 65%; top: 50%;}
+    60%  {left: 25%; top: 50%;}
+    80%  {left: 20%; top: 30%; transform: skewX(-40deg);}
+    100% {left: 45%; top: 10%;}
+}
+.purdue_logo {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    top: 0;
+    background-image:url(PU-V-Full-RGB.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation-duration: 5s;
+    animation-name: cwRotate;
+    animation-iteration-count: infinite;
+}
+@keyframes spinning {
+    from    {background-color:#8E6F3E; left:5%; top: 5%; transform: rotate(0deg);}
+    10%     {background-color:#DAAA00; left:5%; top:5%; transform: rotate(36deg);}
+    20%     {background-color:#CFB991; left:85%; top:5%; transform: rotate(72deg);}
+    30%     {background-color:#DDB945; left:85%; top:5%; transform: rotate(108deg);}
+    40%     {background-color:#EBD99F; left:85%; top:85%; transform: rotate(144deg);}
+    50%     {background-color:#EBD99F; left:85%; top:85%; transform: rotate(180deg);}
+    60%     {background-color:#EBD99F; left:50%; top:50%; transform: rotate(216deg);}
+    70%     {background-color:#DDB945; left:50%; top:50%; transform: rotate(252deg);}
+    80%     {background-color:#CFB991; left:5%; top:85%; transform: rotate(288deg);}
+    90%     {background-color:#DAAA00; left:5%; top:85%; transform: rotate(324deg);}
+    to      {background-color:#8E6F3E; left:5%; top:5%; transform: rotate(360deg);}
+}
+.computer {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    top: 0;
+    background-image:url(Windows_Chicago_My_Computer.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    border-radius: 20%;
+    animation-duration: 8s;
+    animation-name: spinning;
+    animation-iteration-count: infinite;
+}
